@@ -1,0 +1,14 @@
+#Downloaded image and annotation data
+data/
+
+#Python cache files
+_pycache__/
+*py[cod]
+
+#jupyter checkpoints
+.ipynb_checkpoints/
+
+#virtual environments
+
+.venv/
+venv/
