@@ -1,0 +1,41 @@
+﻿image_id,original_filename,split_index,split_description,scale,image_status,original_folder
+image_000007,003_60kx.dm3,1,,0.16775516,available,Test_18_08_2022_B2/L9_Phi_2.5_EA_5
+image_000008,006_60kx.dm3,1,,0.16775516,available,Test_18_08_2022_B2/L9_Phi_2.5_EA_5
+image_000009,008_60kx.dm3,1,,0.16775516,available,Test_18_08_2022_B2/L9_Phi_2.5_EA_5
+image_000010,009_60kx.dm3,1,,0.16775516,available,Test_18_08_2022_B2/L9_Phi_2.5_EA_5
+image_000011,011_60kx.dm3,1,,0.16775516,available,Test_18_08_2022_B2/L9_Phi_2.5_EA_5
+image_000012,003_60kx.dm3,1,,0.16775516,available,Test_18_08_2022_B2/O10_Phi2.3_EA_1
+image_000013,004_60kx.dm3,1,,0.16775516,available,Test_18_08_2022_B2/O10_Phi2.3_EA_1
+image_000014,005_60kx.dm3,1,,0.16775516,available,Test_18_08_2022_B2/O10_Phi2.3_EA_1
+image_000015,006_60kx.dm3,1,,0.16775516,available,Test_18_08_2022_B2/O10_Phi2.3_EA_1
+image_000016,007_60kx.dm3,1,,0.16775516,available,Test_18_08_2022_B2/O10_Phi2.3_EA_1
+image_000017,008_60kx.dm3,1,left,0.16775516,available,Test_18_08_2022_B2/O10_Phi2.3_EA_1
+image_000018,008_60kx.dm3,2,right,0.16775516,available,Test_18_08_2022_B2/O10_Phi2.3_EA_1
+image_000019,009_60kx.dm3,1,,0.16775516,available,Test_18_08_2022_B2/O10_Phi2.3_EA_1
+image_000020,010_60kx.dm3,1,,0.16775516,available,Test_18_08_2022_B2/O10_Phi2.3_EA_1
+image_000021,011_60kx.dm3,1,,0.16775516,available,Test_18_08_2022_B2/O10_Phi2.3_EA_1
+image_000022,007_60kx.dm3,1,,0.16775516,available,Test_18_08_2022_B2/Q10_Phi2.3_EA_5
+image_000023,012_60kx.dm3,1,,0.16775516,available,Test_18_08_2022_B2/Q10_Phi2.3_EA_5
+image_000024,002_60kx.dm3,1,,0.16775516,available,Test_18_08_2022_B2/S10_Phi2.5_EA_1
+image_000025,003_60kx.dm3,1,,0.16775516,available,Test_18_08_2022_B2/S10_Phi2.5_EA_1
+image_000026,004_60kx.dm3,1,,0.16775516,available,Test_18_08_2022_B2/S10_Phi2.5_EA_1
+image_000027,005_60kx.dm3,1,,0.16775516,available,Test_18_08_2022_B2/S10_Phi2.5_EA_1
+image_000028,005_30kx.dm3,1,,0.34064496,not_processed,Test_21_02_2023_w_wo_Teflon_plug/C1_5bar_3x_Luft_2p5phi
+image_000029,007_30kx.dm3,1,,0.34064496,not_processed,Test_21_02_2023_w_wo_Teflon_plug/C1_5bar_3x_Luft_2p5phi
+image_000030,005_30kx.dm3,1,,0.34064496,not_processed,Test_29_07_2022/A10
+image_000031,006_30kx_top.tif,1,upper,0.34064496,available,Test_29_07_2022/A10
+image_000032,006_30kx_bottom.tif,2,lower,0.34064496,available,Test_29_07_2022/A10
+image_000033,007_30kx_top.tif,1,upper left ,0.34064496,available,Test_29_07_2022/A10
+image_000034,007_30kxFR.tif,2,far right,0.34064496,available,Test_29_07_2022/A10
+image_000035,007_30kx_BL.tif,3,lower left,0.34064496,available,Test_29_07_2022/A10
+image_000036,007_30kx_mid.tif,4,center,0.34064496,available,Test_29_07_2022/A10
+image_000037,008_30kx_large.tif,1,center (large),0.34064496,available,Test_29_07_2022/A10
+image_000038,008_30kx_bottom.tif,2,lower,0.34064496,available,Test_29_07_2022/A10
+image_000039,008_30kx_small.tif,3,small,0.34064496,available,Test_29_07_2022/A10
+image_000040,009_30kx.dm3,1,large,0.34064496,not_processed,Test_29_07_2022/A10
+image_000041,010_30kx.dm3,1,,0.34064496,not_processed,Test_29_07_2022/A10
+image_000042,014_30kx.dm3,1,,0.34064496,not_processed,Test_29_07_2022/A10
+image_000043,016_30kx.dm3,1,,0.34064496,not_processed,Test_29_07_2022/A10
+image_000044,009_30kx.dm3,1,upper right,0.34064496,available,Test_29_07_2022/A10
+image_000045,009_30kx.dm3,2,small,0.34064496,available,Test_29_07_2022/A10
+image_000046,014_30kx.dm3,1,right,0.34064496,available,Test_29_07_2022/A10

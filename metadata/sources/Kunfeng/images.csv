@@ -1,0 +1,85 @@
+﻿image_id,original_filename,split_index,split_description,scale,image_status,Source Folder
+image_000001,75kx_1.tif,1,,0.2849,available,FW200Comp/ACP2022_1
+image_000002,75kx_3.tif,1,,0.2849,available,FW200Comp/ACP2022_1
+image_000003,75kx_5.tif,1,left (large),0.2849,available,FW200Comp/ACP2022_1
+image_000004,75kx_5.tif,2,right,0.2849,available,FW200Comp/ACP2022_1
+image_000005,75kx_6.tif,1,upper,0.2849,available,FW200Comp/ACP2022_1
+image_000006,75kx_6.tif,2,lower right,0.2849,available,FW200Comp/ACP2022_1
+image_000007,75kx_6.tif,3,lower left,0.2849,available,FW200Comp/ACP2022_1
+image_000008,75kx_10.tif,1,leftmost,0.2849,available,FW200Comp/ACP2022_1
+image_000009,75kx_10.tif,2,upper right,0.2849,available,FW200Comp/ACP2022_1
+image_000010,75kx_10.tif,3,lower right,0.2849,available,FW200Comp/ACP2022_1
+image_000011,75kx_13.tif,1,right,0.2849,available,FW200Comp/ACP2022_1
+image_000012,75kx_13.tif,2,left low,0.2849,available,FW200Comp/ACP2022_1
+image_000013,75kx_13.tif,3,left upper,0.2849,available,FW200Comp/ACP2022_1
+image_000014,75kx.tif,1,lower,0.2849,available,FW200Fresh/ACP2022_1
+image_000015,75kx_3.tif,1,left,0.2849,available,FW200Fresh/ACP2022_1
+image_000016,75kx_3.tif,2,right,0.2849,available,FW200Fresh/ACP2022_1
+image_000017,75kx_4.tif,1,,0.2849,available,FW200Fresh/ACP2022_1
+image_000018,75kx_6.tif,1,center,0.2849,available,FW200Fresh/ACP2022_1
+image_000019,75kx_6.tif,2,right,0.2849,available,FW200Fresh/ACP2022_1
+image_000020,75kx_8.tif,1,center,0.2849,available,FW200Fresh/ACP2022_1
+image_000021,75kx_8.tif,2,right,0.2849,available,FW200Fresh/ACP2022_1
+image_000022,75kx_9.tif,1,left large,0.2849,available,FW200Fresh/ACP2022_1
+image_000023,75kx_9.tif,2,left small,0.2849,available,FW200Fresh/ACP2022_1
+image_000024,75kx_9.tif,3,center upper,0.2849,available,FW200Fresh/ACP2022_1
+image_000025,75kx_9.tif,4,lower center,0.2849,available,FW200Fresh/ACP2022_1
+image_000026,75kx_10.tif,1,lower,0.2849,available,FW200Fresh/ACP2022_1
+image_000027,75kx_10.tif,2,upper,0.2849,available,FW200Fresh/ACP2022_1
+image_000028,75kx_17.tif,1,,0.2849,available,FW200Fresh/ACP2022_1
+image_000029,75kx_18.tif,1,,0.2849,available,FW200Fresh/ACP2022_1
+image_000030,75kx_21.tif,1,upper,0.2849,available,FW200Fresh/ACP2022_1
+image_000031,75kx_21.tif,2,lower,0.2849,available,FW200Fresh/ACP2022_1
+image_000032,75kx_19.tif,1,left,0.2849,available,FW200Fresh/ACP2022_1
+image_000033,75kx_19.tif,2,right,0.2849,available,FW200Fresh/ACP2022_1
+image_000034,75kx_22.tif,1,lower left,0.2849,available,FW200Fresh/ACP2022_1
+image_000035,75kx_22.tif,2,upper,0.2849,available,FW200Fresh/ACP2022_1
+image_000036,75kx_22.tif,3,,0.2849,available,FW200Fresh/ACP2022_1
+image_000037,75kx_23.tif,1,,0.2849,available,FW200Fresh/ACP2022_1
+image_000038,75kx_26.tif,1,,0.2849,available,FW200Fresh/ACP2022_1
+image_000039,75kx_3.tif,1,,0.2849,available,PR90Comp/ACP2022_1
+image_000040,75kx_11.tif,1,upper center,0.2849,available,PR90Comp/ACP2022_1
+image_000041,75kx_11.tif,2,small center,0.2849,available,PR90Comp/ACP2022_1
+image_000042,75kx_11.tif,3,lower center,0.2849,available,PR90Comp/ACP2022_1
+image_000043,75kx_13.tif,1,lower,0.2849,available,PR90Comp/ACP2022_1
+image_000044,75kx_13.tif,2,upper,0.2849,available,PR90Comp/ACP2022_1
+image_000045,75kx_14.tif,1,large center,0.2849,not_processed,PR90Comp/ACP2022_1
+image_000046,75kx_14.tif,2,right upper,0.2849,available,PR90Comp/ACP2022_1
+image_000047,75kx_15.tif,1,,0.2849,available,PR90Comp/ACP2022_1
+image_000048,75kx_23.tif,1,large center,0.2849,available,PR90Comp/ACP2022_1
+image_000049,75kx_23.tif,2,left medium size,0.2849,available,PR90Comp/ACP2022_1
+image_000050,75kx_24.tif,1,,0.2849,available,PR90Comp/ACP2022_1
+image_000051,75kx_25.tif,1,upper,0.2849,available,PR90Comp/ACP2022_1
+image_000052,75kx_25.tif,2,lower,0.2849,available,PR90Comp/ACP2022_1
+image_000053,75kx.tif,1,right,0.2849,available,PR90Fresh/ACP2022_1
+image_000054,75kx.tif,1,lowest,0.2849,available,PR90Fresh/ACP2022_1
+image_000055,75kx_2.tif,1,largest,0.2849,available,PR90Fresh/ACP2022_1
+image_000056,75kx_2.tif,2,right lower,0.2849,available,PR90Fresh/ACP2022_1
+image_000057,75kx_5.tif,1,right large,0.2849,available,PR90Fresh/ACP2022_1
+image_000058,75kx_5.tif,2,left large,0.2849,available,PR90Fresh/ACP2022_1
+image_000059,75kx_3.tif,1,largest,0.2849,available,PR90Fresh/ACP2022_1
+image_000060,75kx_6.tif,1,,0.2849,available,PR90Fresh/ACP2022_1
+image_000061,75kx_7.tif,1,center ,0.2849,available,PR90Fresh/ACP2022_1
+image_000062,75kx_7.tif,2,left lower,0.2849,available,PR90Fresh/ACP2022_1
+image_000063,75kx_8.tif,1,upper ,0.2849,not_processed,PR90Fresh/ACP2022_1
+image_000064,75kx_10.tif,1,lower main,0.2849,available,PR90Fresh/ACP2022_1
+image_000065,75kx_10.tif,2,above big,0.2849,available,PR90Fresh/ACP2022_1
+image_000066,75kx_11.tif,1,right,0.2849,not_processed,PR90Fresh/ACP2022_1
+image_000067,75kx_11.tif,2,left,0.2849,available,PR90Fresh/ACP2022_1
+image_000068,75kx_12.tif,1,,0.2849,not_processed,PR90Fresh/ACP2022_1
+image_000069,75kx_13.tif,1,big,0.2849,not_processed,PR90Fresh/ACP2022_1
+image_000070,75kx_14.tif,1,left low,0.2849,available,PR90Fresh/ACP2022_1
+image_000071,75kx_14.tif,2,right lower,0.2849,available,PR90Fresh/ACP2022_1
+image_000072,75kx_20.tif,1,large,0.2849,not_processed,PR90Fresh/ACP2022_1
+image_000073,75kx_20.tif,2,center medium,0.2849,available,PR90Fresh/ACP2022_1
+image_000074,75kx_16.tif,1,upper,0.2849,available,PR90Fresh/ACP2022_1
+image_000075,75kx_16.tif,2,lower,0.2849,not_processed,PR90Fresh/ACP2022_1
+image_000076,75kx_22.tif,1,left,0.2849,available,PR90Fresh/ACP2022_1
+image_000077,75kx_22.tif,2,center,0.2849,available,PR90Fresh/ACP2022_1
+image_000078,75kx_22.tif,3,right,0.2849,not_processed,PR90Fresh/ACP2022_1
+image_000079,75kx_23.tif,1,upper right,0.2849,available,PR90Fresh/ACP2022_1
+image_000080,75kx_23.tif,2,2nd lowest large,0.2849,available,PR90Fresh/ACP2022_1
+image_000081,75kx_23.tif,3,2nd highest,0.2849,available,PR90Fresh/ACP2022_1
+image_000082,75kx_23.tif,4,lower right,0.2849,available,PR90Fresh/ACP2022_1
+image_000083,75kx_26.tif,1,upper,0.2849,available,PR90Fresh/ACP2022_1
+image_000084,75kx_26.tif,2,lower,0.2849,not_processed,PR90Fresh/ACP2022_1
