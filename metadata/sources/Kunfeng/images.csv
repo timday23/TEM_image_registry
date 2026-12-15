@@ -1,4 +1,4 @@
-﻿image_id,original_filename,split_index,split_description,scale,image_status,Source Folder
+﻿image_id,original_filename,split_index,split_description,scale,image_status,original_folder
 image_000001,75kx_1.tif,1,,0.2849,available,FW200Comp/ACP2022_1
 image_000002,75kx_3.tif,1,,0.2849,available,FW200Comp/ACP2022_1
 image_000003,75kx_5.tif,1,left (large),0.2849,available,FW200Comp/ACP2022_1
