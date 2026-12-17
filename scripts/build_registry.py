@@ -414,6 +414,54 @@ def validate_annotations(annotation_registry):
 
 
 
-    
+def save_registry(image_registry, annotation_registry, validation_issues):
+    """
+    Save the consolidated registries and validation report as CSV files.
+    """
 
-                    
+    #Create the output directory if it does not already exist
+    REGISTRY_DIR.mkdir(parents=True, exist_ok=True)
+
+    #Convert validation issues into DataFrame
+    #Define columns explicittly so report has consistent structure even if no issues found
+    report_columns = [
+        "source",
+        "image_id",
+        "segmenter",
+        "annotation_class",
+        "check",
+        "expected",
+        "actual"
+    ]
+
+    validation_report = pd.DataFrame(
+        validation_issues,
+        columns=report_columns
+    )
+
+    #save consolidated image and annotation registries
+
+    image_registry.to_csv(
+        REGISTRY_DIR / "image_registry.csv",
+        index=False,
+        encoding = "utf-8-sig"
+    )
+
+    annotation_registry.to_csv(
+        REGISTRY_DIR / "annotation_registry.csv",
+        index=False,
+        encoding = "utf-8-sig"
+    )
+
+    # Save the validation report.
+    validation_report.to_csv(
+        REGISTRY_DIR / "validation_report.csv",
+        index=False,
+        encoding="utf-8-sig"
+    )
+
+    print("\nRegistry files saved successfully.")
+    print(f"Output directory: {REGISTRY_DIR}")
+    print(f"Validation issues: {len(validation_report)}")
+
+    return validation_report
