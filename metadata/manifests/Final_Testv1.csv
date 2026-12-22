@@ -1,0 +1,14 @@
+new_image_id,original_image_id,scale,source,segmenter
+image_000001,image_000010,0.2849,Kunfeng,LK
+image_000002,image_000024,0.2849,Kunfeng,JW
+image_000003,image_000026,0.2849,Kunfeng,JW
+image_000004,image_000043,0.2849,Kunfeng,LK
+image_000005,image_000052,0.2849,Kunfeng,KO
+image_000006,image_000055,0.2849,Kunfeng,LK
+image_000007,image_000057,0.2849,Kunfeng,RO
+image_000008,image_000059,0.2849,Kunfeng,JW
+image_000009,image_000065,0.2849,Kunfeng,JW
+image_000010,image_000067,0.2849,Kunfeng,LK
+image_000011,image_000010,0.16775516,Dreier,JW
+image_000012,image_000020,0.16775516,Dreier,RO
+image_000013,image_000024,0.16775516,Dreier,RO
